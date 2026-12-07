@@ -37,7 +37,7 @@ docs = [
 ]
 lint = [
     "ruff==0.17.0",
-    "ty==0.0.87",
+    "ty==1.1.0",
     {include-group = "test"},
 ]
 test = [
